@@ -1,0 +1,14 @@
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\bin\Debug\net10.0\Ejercicio6.exe
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\bin\Debug\net10.0\Ejercicio6.deps.json
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\bin\Debug\net10.0\Ejercicio6.runtimeconfig.json
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\bin\Debug\net10.0\Ejercicio6.dll
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\bin\Debug\net10.0\Ejercicio6.pdb
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.AssemblyInfoInputs.cache
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.AssemblyInfo.cs
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.csproj.CoreCompileInputs.cache
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.dll
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\refint\Ejercicio6.dll
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.pdb
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\Ejercicio6.genruntimeconfig.cache
+C:\Users\ESTUDIANTE\Desktop\Practicos Fernando Espinoza A1\Modulo 3\Clase 24\Ejercicio6\obj\Debug\net10.0\ref\Ejercicio6.dll
